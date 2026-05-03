@@ -1,0 +1,28 @@
+// 改编自 https://github.com/devcontainers/templates
+{
+    "name": "dev-env",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+      "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-vscode.cpptools-extension-pack",
+                "EditorConfig.EditorConfig"
+                // rust-lang.rust-analyzer
+            ]
+        }
+    }
+
+    // 要添加到开发容器中的功能。更多信息：https://containers.dev/features。
+    // "features": {},
+
+    // 使用 'forwardPorts' 使容器内的端口列表在本地可用。
+    // "forwardPorts": [],
+
+    // 配置工具特定的属性。
+    // "customizations": {},
+
+    // 取消注释以改用 root 用户连接。更多信息：https://aka.ms/dev-containers-non-root。
+    // "remoteUser": "root"
+}

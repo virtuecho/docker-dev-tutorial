@@ -1,0 +1,17 @@
+# 基于 debian:bookworm 基础镜像
+FROM debian:bookworm
+
+# 添加 python3
+RUN apt-get update  \
+    && DEBIAN_FRONTEND=noninteractive apt-get install -yy --no-install-recommends python3 \
+    && apt-get clean \
+    && rm -rf /var/lib/apt/lists/*
+
+# 切换到 /app 作为工作目录
+WORKDIR /app
+
+# 将 Dockerfile 从宿主机复制到 /app 用于演示
+COPY Dockerfile /app/Dockerfile
+
+# 设置要执行的程序（含参数）
+ENTRYPOINT ["python3", "-m", "http.server", "3000"]

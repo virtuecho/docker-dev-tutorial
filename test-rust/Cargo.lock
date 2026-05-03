@@ -1,0 +1,7 @@
+# 此文件由 Cargo 自动生成。
+# 请勿手动编辑。
+version = 4
+
+[[package]]
+name = "rust-test"
+version = "0.1.0"
