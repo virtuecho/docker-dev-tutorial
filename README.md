@@ -2,7 +2,7 @@
 
 > [中文版本](README-zh.md)
 
-This repository provides a Docker-based containerized development environment covering multiple topics from basic tools to systems programming.
+A Docker-based tutorial for developer tools — each directory is a self-contained, reproducible environment that walks you through a specific topic, from command-line basics through to systems programming and network diagnostics.
 
 ## Directory
 
