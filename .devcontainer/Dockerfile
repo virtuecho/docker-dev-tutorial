@@ -1,4 +1,4 @@
-# 改编自 https://github.com/devcontainers/images/blob/main/src/cpp/.devcontainer/Dockerfile
+# Adapted from https://github.com/devcontainers/images/blob/main/src/cpp/.devcontainer/Dockerfile
 FROM rust:1-bookworm
 
 RUN apt-get update && export DEBIAN_FRONTEND=noninteractive \

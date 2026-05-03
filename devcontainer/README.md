@@ -1,17 +1,19 @@
-# Visual Studio Code 开发容器
+# Visual Studio Code Dev Containers
 
-"VS Code 开发容器扩展让你将容器用作功能齐全的开发环境。"
+> [中文版本](README-zh.md)
 
-1. 在 VS Code 中安装开发容器扩展。https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers
+"The VS Code Dev Containers extension lets you use a container as a full-featured development environment."
 
-1. 从命令面板（F1）运行"开发容器：在容器中打开文件夹..."命令，并选择此仓库的根目录。
+1. Install the Dev Containers extension in VS Code. https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers
 
-   请注意，我们已在仓库根目录放置了一组示例开发容器配置文件。
+1. Run the "Dev Containers: Open Folder in Container..." command from the Command Palette (F1) and select the root of this repository.
 
-1. 尝试编译并运行 `test-c`。
+   Note that we have placed a set of sample dev container configuration files at the root of the repository.
 
-1. 按照以下说明设置 Git：https://code.visualstudio.com/remote/advancedcontainers/sharing-git-credentials
+1. Try compiling and running `test-c`.
 
-   或者在开发容器内创建单独的密钥对并添加到 GitHub。
+1. Follow the instructions for setting up Git: https://code.visualstudio.com/remote/advancedcontainers/sharing-git-credentials
 
-1. 我们建议你将开发容器配置文件复制到你自己的工作区（即你放置练习和项目文件的位置），并在那里打开开发容器。
+   Alternatively, create a separate key pair inside the dev container and add it to GitHub.
+
+1. We recommend that you copy the dev container configuration files to your own workspace (i.e. where you place your exercise and project files) and open the dev container there.

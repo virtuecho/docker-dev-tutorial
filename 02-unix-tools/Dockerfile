@@ -1,11 +1,11 @@
-# 使用基础镜像
+# Use base image
 FROM debian:bookworm
 
-# 安装所需软件包
+# Install required packages
 RUN DEBIAN_FRONTEND=noninteractive apt-get update \
     && apt-get install -y --no-install-recommends coreutils vim xxd file man \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
-# 设置工作目录
+# Set working directory
 WORKDIR /workspace

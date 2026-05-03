@@ -1,4 +1,4 @@
-// 改编自 https://github.com/devcontainers/templates
+// Adapted from https://github.com/devcontainers/templates
 {
     "name": "dev-env",
     "build": {
@@ -14,15 +14,15 @@
         }
     }
 
-    // 要添加到开发容器中的功能。更多信息：https://containers.dev/features。
+    // Features to add to the dev container. More info: https://containers.dev/features.
     // "features": {},
 
-    // 使用 'forwardPorts' 使容器内的端口列表在本地可用。
+    // Use 'forwardPorts' to make a list of ports inside the container available locally.
     // "forwardPorts": [],
 
-    // 配置工具特定的属性。
+    // Configure tool-specific properties.
     // "customizations": {},
 
-    // 取消注释以改用 root 用户连接。更多信息：https://aka.ms/dev-containers-non-root。
+    // Uncomment to connect as root instead. More info: https://aka.ms/dev-containers-non-root.
     // "remoteUser": "root"
 }

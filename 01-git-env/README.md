@@ -1,37 +1,39 @@
-# Git 版本控制
+# Git Version Control
 
-## 使用 Docker
-我们会提供一个 `Dockerfile`，其中包含完成练习所需的依赖。
+> [中文版本](README-zh.md)
 
-请注意，如果你使用的是 Linux 或 WSL 2/Linux，可能不需要使用 Docker 来完成练习。此外，请参见下文关于使用 VS Code 开发容器的替代方案说明。
+## Using Docker
+We provide a `Dockerfile` containing the dependencies needed to complete the exercises.
 
-你需要：
-1. 使用 `docker build` 从 `Dockerfile` 构建镜像。
-1. 下载练习文件（如果有）并放置在某个目录中。
-1. 使用 `docker run` 运行容器，并将包含所需文件的目录绑定挂载。
+Note that if you are using Linux or WSL 2/Linux, you may not need Docker to complete the exercises. Also see below for an alternative approach using VS Code dev containers.
 
-请记住，当容器终止时，绑定挂载目录以外的文件更改将会"丢失"。
+You need to:
+1. Build an image from the `Dockerfile` using `docker build`.
+1. Download the exercise files (if any) and place them in a directory.
+1. Run a container using `docker run`, bind mounting the directory containing the required files.
 
-### 示例
+Remember that file changes outside the bind mounted directory will be "lost" when the container terminates.
+
+### Example
 ```bash
 $ cd 01-git-env/
-# 将练习文件放在 01-git-env/ 目录中（没有文件）
+# Place exercise files in the 01-git-env/ directory (no files)
 $ docker build -t my-dev-env .
 $ docker run -it -v "$(pwd)":/workspace my-dev-env /bin/bash
-# 在 /workspace 目录下完成练习
+# Complete the exercises under /workspace
 ```
 
-### 注意事项
-在 Docker 容器内使用 SSH 存在复杂性，因为容器内生成的密钥对仅在容器内可用（除非绑定挂载 `~/.ssh`）。
+### Notes
+There are complexities around using SSH inside a Docker container, as key pairs generated inside a container are only available inside that container (unless you bind mount `~/.ssh`).
 
-这将影响针对远程仓库（GitHub）的 `git` 操作（例如 `git clone`、`git pull`、`git push`）。
+This will affect `git` operations (e.g. `git clone`, `git pull`, `git push`) against remote repositories (GitHub).
 
-有以下几种解决方案：
-1. 仅在宿主机上执行 `git` 操作，并绑定挂载目录
-1. 使用 HTTPS，https://stackoverflow.com/a/70320541
-1. 使用 Visual Studio Code 开发容器
+There are several solutions:
+1. Perform `git` operations only on the host machine and bind mount the directory
+1. Use HTTPS, https://stackoverflow.com/a/70320541
+1. Use Visual Studio Code dev containers
 
-## Visual Studio Code 开发容器
-虽然我们将继续提供 Dockerfile 以支持普通的 Docker 体验，你也可以使用 [Visual Studio Code 开发容器](https://code.visualstudio.com/docs/devcontainers/containers) 来获得容器支持的 VS Code 开发环境。
+## Visual Studio Code Dev Containers
+While we will continue to provide Dockerfiles to support a plain Docker experience, you can also use [Visual Studio Code dev containers](https://code.visualstudio.com/docs/devcontainers/containers) for a container-backed VS Code development environment.
 
-请参见 `devcontainer` 获取更多说明。
+See `devcontainer` for more instructions.
